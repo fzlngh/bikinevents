@@ -1,0 +1,6 @@
+.env*
+!.env.example
+/bikinevent-api
+/coverage.out
+/coverage.html
+*.log
