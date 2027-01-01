@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 200" fill="none">
+  <defs>
+    <linearGradient id="beBlue" x1="20" y1="20" x2="170" y2="190" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1B84BE"/>
+      <stop offset="0.55" stop-color="#128FB4"/>
+      <stop offset="1" stop-color="#0DA59D"/>
+    </linearGradient>
+    <linearGradient id="beWarm" x1="120" y1="119" x2="143" y2="150" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F6A623"/>
+      <stop offset="1" stop-color="#E87924"/>
+    </linearGradient>
+  </defs>
+
+  <!-- browser window -->
+  <path d="M46 96V34C46 26.268 52.268 20 60 20H126C133.732 20 140 26.268 140 34V86C140 95 135 100 126 100H115" stroke="url(#beBlue)" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="113" cy="34" r="4" fill="#128FB4"/>
+  <circle cx="125" cy="34" r="4" fill="#128FB4"/>
+  <circle cx="137" cy="34" r="4" fill="#0DA59D"/>
+
+  <!-- target ring and circuit arms -->
+  <circle cx="72" cy="73" r="23" stroke="url(#beBlue)" stroke-width="10"/>
+  <circle cx="72" cy="73" r="5" fill="#0DA59D"/>
+  <path d="M95 60H111L124 47" stroke="url(#beBlue)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="126" cy="45" r="4.5" fill="#0DA59D"/>
+  <path d="M95 73H120L132 61" stroke="url(#beBlue)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="134" cy="59" r="4" fill="#128FB4"/>
+  <path d="M95 86H105V76" stroke="url(#beBlue)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="105" cy="74" r="3.5" fill="#0DA59D"/>
+
+  <!-- layered base strokes -->
+  <path d="M47 104V114C47 137 64 156 88 170" stroke="url(#beBlue)" stroke-width="9" stroke-linecap="round"/>
+  <path d="M36 119C40 144 59 165 86 181" stroke="#1B84BE" stroke-width="7" stroke-linecap="round"/>
+  <path d="M50 140C59 155 72 167 88 176" stroke="url(#beWarm)" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- big checkmark -->
+  <path d="M63 102L93 129L150 68" stroke="url(#beBlue)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- star and sparks -->
+  <path d="M150 25L154.2 36.2L166 36.7L156.7 44.1L159.7 55.6L150 49L140.3 55.6L143.3 44.1L134 36.7L145.8 36.2L150 25Z" fill="#129A9F"/>
+  <path d="M124 28L127 22" stroke="#F29B2E" stroke-width="4" stroke-linecap="round"/>
+  <path d="M133 22L135 16" stroke="#F29B2E" stroke-width="4" stroke-linecap="round"/>
+  <path d="M117 37L111 34" stroke="#F29B2E" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- envelope -->
+  <rect x="98" y="121" width="58" height="43" rx="6" stroke="url(#beBlue)" stroke-width="8.5" fill="#FFF9EA" fill-opacity="0.01"/>
+  <path d="M100 126L127 146L154 126" stroke="url(#beBlue)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M127 146C128 134 136 124 149 121C146 134 139 144 129 151Z" fill="url(#beWarm)"/>
+  <path d="M139 128C141 125 144 123 147 122" stroke="#FFD37B" stroke-width="2" stroke-linecap="round"/>
+</svg>
